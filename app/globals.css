@@ -3,272 +3,82 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: dark;
-  --desk-bg: #120804;
-  --desk-wood: #1f1008;
-  --desk-wood-light: #3a1e10;
-
-  /* Primary Antique Book Palette */
-  --base: #120804;
-  --paper: #FBF5E8;
-  --paper-light: #FFFDF4;
-  --paper-aged: #F5ECDA;
-  --ink: #2C1810;
-  --ink-muted: #6B4E3D;
-  --burgundy: #4A1A24;
-  --burgundy-dark: #2D0F16;
-  --burgundy-light: #682936;
-  --dustyrose: #B05364;
-  --dustyrose-dark: #8C2E10;
-  --rose-accent: #B53000;
-  --sage: #4E7C38;
-  --gold: #D4A325;
-  --gold-light: #F9EC88;
-  --border: rgba(212, 163, 37, 0.35);
-
-  --shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.3);
-  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.5);
-  --shadow-elevated: 0 20px 50px rgba(0, 0, 0, 0.7);
-
-  /* Aliases for legacy component compatibility */
-  --stardew-sky: #120804;
-  --stardew-night: #1f1008;
-  --stardew-parchment: #FBF5E8;
-  --stardew-parchment-light: #FFFDF4;
-  --stardew-parchment-dark: #F5ECDA;
-  --stardew-wood-dark: #2A1409;
-  --stardew-wood-mid: #3E2012;
-  --stardew-wood-light: #6B4E3D;
-  --stardew-gold: #D4A325;
-  --stardew-blue: #4A1A24;
-  --stardew-brown-text: #2C1810;
-  --stardew-body-text: #FBF5E8;
+  color-scheme: light;
+  --paper: #F5F0E8;
+  --surface: #FFFFFF;
+  --surface-soft: #EFE8DC;
+  --ink: #1C1A18;
+  --ink-muted: #574F47;
+  --accent: #C96F4B;
+  --accent-dark: #A55333;
+  --botanical: #2F6E4E;
+  --border: #DFD5C5;
 }
 
-* {
-  box-sizing: border-box;
-}
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
 
-html {
-  scroll-behavior: smooth;
-  background-color: #120804;
-  color: #FBF5E8;
-}
+  html {
+    background-color: var(--paper);
+    color: var(--ink);
+  }
 
-body {
-  margin: 0;
-  background-color: #120804;
-  min-height: 100vh;
-  color: #FBF5E8;
-  overflow-x: hidden;
-  font-family: var(--font-sans), 'DM Sans', sans-serif;
-  font-size: 16px;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-}
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--paper);
+    color: var(--ink);
+    overflow-x: hidden;
+    font-family: var(--font-sans), 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
 
-::selection {
-  background: #D4A325;
-  color: #120804;
-}
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  a[href],
+  select:not(:disabled),
+  summary,
+  label[for] {
+    cursor: pointer;
+  }
 
-/* Base Container Primitive */
-.container-page {
-  @apply mx-auto w-full max-w-5xl px-4 sm:px-6 md:px-8 lg:px-12 pb-28 sm:pb-32;
-}
+  button:disabled,
+  [aria-disabled='true'],
+  select:disabled,
+  input:disabled {
+    cursor: not-allowed;
+  }
 
-/* Elegant Antique Card Panel */
-.card,
-.stardew-panel {
-  background-color: #FBF5E8;
-  color: #2C1810;
-  border: 1px solid rgba(212, 163, 37, 0.35);
-  border-radius: 16px;
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5), inset 0 0 25px rgba(212, 163, 37, 0.06);
-  transition: all 0.2s ease;
-}
-
-.card p,
-.stardew-panel p {
-  color: #4A3326;
-}
-
-.card h1,
-.card h2,
-.card h3,
-.stardew-panel h1,
-.stardew-panel h2,
-.stardew-panel h3 {
-  color: #4A1A24;
-  font-family: var(--font-display), 'Cormorant Garamond', serif;
-}
-
-/* Elegant Inner Card for child components */
-.card-inner {
-  background-color: #FFFDF4;
-  border: 1px solid rgba(212, 163, 37, 0.28);
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  color: #2C1810;
-  transition: all 0.15s ease;
-}
-
-.card-paper {
-  background: linear-gradient(180deg, #FBF5E8 0%, #F5ECDA 100%);
-  border: 1px solid rgba(212, 163, 37, 0.35);
-  border-radius: 14px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  color: #2C1810;
-}
-
-/* Antique & Burgundy Buttons */
-.btn-primary,
-.stardew-btn {
-  font-family: var(--font-sans), 'DM Sans', sans-serif;
-  font-weight: 700;
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  justify-content: center;
-  border-radius: 9999px;
-  background: linear-gradient(135deg, #4A1A24 0%, #2D0F16 100%);
-  color: #F9EC88;
-  border: 1px solid rgba(212, 163, 37, 0.5);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.15);
-  padding: 10px 24px;
-  text-decoration: none;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.btn-primary:hover,
-.stardew-btn:hover {
-  background: linear-gradient(135deg, #5C222E 0%, #38131C 100%);
-  color: #FFFFFF;
-  border-color: #D4A325;
-  box-shadow: 0 6px 20px rgba(212, 163, 37, 0.3);
-  transform: translateY(-1px);
-}
-
-.btn-primary:active,
-.stardew-btn:active {
-  transform: translateY(1px);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
-}
-
-.btn-secondary {
-  font-family: var(--font-sans), 'DM Sans', sans-serif;
-  font-weight: 600;
-  display: inline-flex;
-  min-height: 42px;
-  align-items: center;
-  justify-content: center;
-  border-radius: 9999px;
-  background: rgba(251, 245, 232, 0.95);
-  color: #4A1A24;
-  border: 1px solid rgba(212, 163, 37, 0.4);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-  padding: 8px 20px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.btn-secondary:hover {
-  background: #FFFDF4;
-  color: #2D0F16;
-  border-color: #D4A325;
-  box-shadow: 0 4px 12px rgba(212, 163, 37, 0.25);
-}
-
-.btn-ghost {
-  @apply inline-flex min-h-[40px] items-center justify-center rounded-full px-4 py-2 text-sm font-semibold text-[#E8D4B4] transition hover:bg-white/10 hover:text-[#F9EC88];
-}
-
-.btn-accent {
-  font-family: var(--font-sans), 'DM Sans', sans-serif;
-  font-weight: 700;
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  justify-content: center;
-  border-radius: 9999px;
-  background: linear-gradient(135deg, #D4A325 0%, #A67812 100%);
-  color: #120804;
-  border: 1px solid rgba(249, 236, 136, 0.6);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
-  padding: 10px 24px;
-  transition: all 0.15s ease;
-}
-
-.btn-accent:hover {
-  background: linear-gradient(135deg, #E6B435 0%, #BA8917 100%);
-  color: #000000;
-  transform: translateY(-1px);
-}
-
-/* Elegant Gilded Hairline Divider */
-.stardew-divider {
-  height: 1px;
-  width: 100%;
-  background: linear-gradient(90deg, transparent, rgba(212, 163, 37, 0.5), transparent);
-  margin: 1.25rem 0;
-}
-
-/* Dark Mahogany Header */
-.stardew-header {
-  background-color: rgba(31, 16, 8, 0.92);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(212, 163, 37, 0.3);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
-}
-
-/* Typography Hierarchy Tokens */
-.section-title {
-  font-family: var(--font-display), 'Cormorant Garamond', serif;
-  font-weight: 600;
-  font-size: 2.25rem;
-  line-height: 1.2;
-  color: #4A1A24;
-}
-
-@media (min-width: 640px) {
-  .section-title {
-    font-size: 3rem;
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
   }
 }
 
-.eyebrow {
-  font-family: var(--font-sans), 'DM Sans', sans-serif;
-  font-size: 0.8rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: #B05364;
+::selection {
+  background: var(--accent);
+  color: #FFFFFF;
 }
 
-.chapter-number {
-  font-family: var(--font-display), 'Cormorant Garamond', serif;
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: #D4A325;
-}
-
-/* Form Inputs */
 .input {
   width: 100%;
+  min-height: 44px;
   border-radius: 10px;
-  border: 1px solid rgba(212, 163, 37, 0.4);
-  background-color: #FFFDF4;
+  border: 1px solid #CFC3B0;
+  background-color: #FFFFFF;
   padding: 10px 14px;
   font-size: 15px;
-  color: #2C1810;
-  outline: none;
-  transition: all 0.15s ease;
+  color: var(--ink);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .input:focus {
-  border-color: #D4A325;
-  box-shadow: 0 0 0 3px rgba(212, 163, 37, 0.25);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(201, 111, 75, 0.22);
 }
 
 .label {
@@ -276,587 +86,31 @@ body {
   display: block;
   font-size: 13px;
   font-weight: 600;
-  color: #4A1A24;
+  color: var(--ink);
 }
 
-.chapter-header-enter {
-  animation: chapterHeaderEnter 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-
-@keyframes chapterHeaderEnter {
-  0% {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.stagger-1 {
-  animation-delay: 0.05s;
-}
-
-.stagger-2 {
-  animation-delay: 0.1s;
-}
-
-.stagger-3 {
-  animation-delay: 0.15s;
-}
-
-.fade-in {
-  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-
-@keyframes fadeIn {
+@keyframes toastIn {
   from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.world-frame-enter {
-  animation: worldFrameEnter 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-
-@keyframes worldFrameEnter {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.soft-pulse {
-  animation: softPulse 2.5s ease-in-out infinite;
-}
-
-@keyframes softPulse {
-  0%, 100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.03);
-  }
-}
-
-/* Chapter Transition Toast / Badge Pulse */
-.animate-chapter-toast {
-  animation: chapterToastFade 2.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
-@keyframes chapterToastFade {
-  0% {
     opacity: 0;
     transform: translateY(-8px);
   }
-  15% {
+  to {
     opacity: 1;
     transform: translateY(0);
   }
-  80% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  100% {
-    opacity: 0;
-    transform: translateY(-6px);
-  }
 }
 
-.chapter-badge-glow {
-  box-shadow: 0 0 12px rgba(249, 236, 136, 0.5), inset 0 0 8px rgba(249, 236, 136, 0.3);
-  animation: badgeGlowPulse 2.5s ease-in-out infinite;
+.animate-toast-in {
+  animation: toastIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
-@keyframes badgeGlowPulse {
-  0%, 100% {
-    box-shadow: 0 0 8px rgba(249, 236, 136, 0.4);
-  }
-  50% {
-    box-shadow: 0 0 16px rgba(249, 236, 136, 0.8), 0 0 24px rgba(212, 163, 37, 0.4);
-  }
-}
-
-/* Confetti Piece */
-.confetti-piece {
-  position: fixed;
-  top: -12px;
-  width: 8px;
-  height: 14px;
-  border-radius: 2px;
-  animation: confettiFall 2.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
-  z-index: 70;
-  pointer-events: none;
-}
-
-@keyframes confettiFall {
-  0% {
-    transform: translateY(0) rotate(0deg);
-    opacity: 1;
-  }
-  80% {
-    opacity: 0.9;
-  }
-  100% {
-    transform: translateY(105vh) rotate(540deg);
-    opacity: 0;
-  }
-}
-
-/* ==========================================================================
-   Interactive 3D Book Page-Turn Transitions (Authentic Physical Book Experience)
-   ========================================================================== */
-
-.book-stage {
-  perspective: 2500px;
-  perspective-origin: 50% 50%;
-}
-
-.preserve-3d {
-  transform-style: preserve-3d;
-}
-
-.backface-hidden {
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-}
-
-/* Page Turn Forward (Right Page Turning Over to Left) */
-.animate-page-flip-forward {
-  animation: pageFlipForward 0.85s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-  transform-origin: left center;
-  will-change: transform, box-shadow;
-}
-
-/* Page Turn Backward (Left Page Turning Over to Right) */
-.animate-page-flip-backward {
-  animation: pageFlipBackward 0.85s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-  transform-origin: right center;
-  will-change: transform, box-shadow;
-}
-
-/* Rapid Page Shuffle (From Hub Table of Contents to Chapter) */
-.animate-page-shuffle {
-  animation: pageShuffleOpening 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
-  will-change: transform, opacity;
-}
-
-/* Dynamic Paper Shadow under Turning Page */
-.animate-page-shadow-under {
-  animation: pageShadowUnder 0.85s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-}
-
-@keyframes pageFlipForward {
-  0% {
-    transform: rotateY(0deg);
-    box-shadow: 0 4px 15px rgba(44, 24, 16, 0.2);
-  }
-  35% {
-    box-shadow: -20px 10px 40px rgba(44, 24, 16, 0.45);
-  }
-  70% {
-    box-shadow: -35px 5px 30px rgba(44, 24, 16, 0.3);
-  }
-  100% {
-    transform: rotateY(-180deg);
-    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
-  }
-}
-
-@keyframes pageFlipBackward {
-  0% {
-    transform: rotateY(0deg);
-    box-shadow: 0 4px 15px rgba(44, 24, 16, 0.2);
-  }
-  35% {
-    box-shadow: 20px 10px 40px rgba(44, 24, 16, 0.45);
-  }
-  70% {
-    box-shadow: 35px 5px 30px rgba(44, 24, 16, 0.3);
-  }
-  100% {
-    transform: rotateY(180deg);
-    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
-  }
-}
-
-@keyframes pageShadowUnder {
-  0% {
-    opacity: 0.1;
-    transform: scaleX(0.9);
-  }
-  45% {
-    opacity: 0.65;
-    transform: scaleX(1);
-  }
-  100% {
-    opacity: 0;
-    transform: scaleX(0.85);
-  }
-}
-
-@keyframes pageShuffleOpening {
-  0% {
-    transform: scale(0.94) translateY(15px);
-    opacity: 0;
-  }
-  50% {
-    transform: scale(1.02) translateY(-4px);
-    opacity: 1;
-  }
-  100% {
-    transform: scale(1) translateY(0);
-    opacity: 1;
-  }
-}
-
-@keyframes storybookContentBloom {
-  0% {
-    opacity: 0;
-    transform: translateY(8px) scale(0.98);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-/* ==========================================================================
-   Antique Physical Book & Wooden Desk Styling (Realistic Handcrafted 3D)
-   ========================================================================== */
-
-/* Rustic Wooden Tabletop Surface with realistic warmth and planks */
-.antique-desk-surface {
-  background-color: #1f1008;
-  background-image:
-    radial-gradient(ellipse at 50% 38%, rgba(135, 75, 42, 0.42) 0%, rgba(32, 16, 8, 0.92) 68%, #100703 100%),
-    repeating-linear-gradient(90deg, transparent 0px, transparent 220px, rgba(10, 5, 2, 0.5) 221px, rgba(70, 36, 18, 0.3) 222px, transparent 224px),
-    linear-gradient(to right, rgba(0, 0, 0, 0.2) 0%, transparent 12%, transparent 88%, rgba(0, 0, 0, 0.2) 100%);
-  box-shadow: inset 0 0 150px rgba(0, 0, 0, 0.92);
-}
-
-/* Hardbound Antique Leather Cover */
-.antique-book-leather {
-  background: linear-gradient(145deg, #3E2012 0%, #2A1409 55%, #1B0C05 100%);
-  border: 1px solid rgba(212, 163, 37, 0.5);
-  box-shadow:
-    0 35px 70px -15px rgba(0, 0, 0, 0.9),
-    0 15px 30px -5px rgba(0, 0, 0, 0.7),
-    inset 0 1px 2px rgba(255, 235, 180, 0.25),
-    inset 0 0 25px rgba(0, 0, 0, 0.85);
-}
-
-/* Stitched Border on Leather */
-.leather-stitch-border {
-  border: 1.5px dashed rgba(212, 163, 37, 0.5);
-  border-radius: 8px;
-}
-
-/* Warm Antique Parchment Paper Texture */
-.antique-parchment-paper {
-  background: linear-gradient(180deg, #FBF5E8 0%, #F5ECDA 100%);
-  box-shadow:
-    inset 0 0 45px rgba(160, 115, 70, 0.14),
-    inset 0 0 12px rgba(130, 85, 45, 0.09);
-}
-
-/* Center Spine Gutter Crease & Thread Binding */
-.spine-gutter-crease {
-  background: linear-gradient(
-    to right,
-    rgba(0, 0, 0, 0) 0%,
-    rgba(40, 20, 10, 0.18) 28%,
-    rgba(30, 14, 6, 0.48) 48%,
-    rgba(12, 5, 2, 0.82) 50%,
-    rgba(30, 14, 6, 0.48) 52%,
-    rgba(40, 20, 10, 0.18) 72%,
-    rgba(0, 0, 0, 0) 100%
-  );
-}
-
-/* Dynamic Stacked Paper Edges Strata Effect */
-.page-stack-edge-left {
-  background: repeating-linear-gradient(
-    90deg,
-    #ECE0CE 0px,
-    #ECE0CE 1px,
-    #D1BEA4 2px,
-    #BBA388 3px
-  );
-  box-shadow: -5px 0 12px rgba(0, 0, 0, 0.45);
-}
-
-.page-stack-edge-right {
-  background: repeating-linear-gradient(
-    90deg,
-    #BBA388 0px,
-    #D1BEA4 1px,
-    #ECE0CE 2px,
-    #ECE0CE 3px
-  );
-  box-shadow: 5px 0 12px rgba(0, 0, 0, 0.45);
-}
-
-.page-stack-edge-bottom {
-  background: repeating-linear-gradient(
-    0deg,
-    #BBA388 0px,
-    #D1BEA4 1px,
-    #ECE0CE 2px,
-    #ECE0CE 3px
-  );
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
-}
-
-/* Silk Ribbon Bookmark */
-.silk-ribbon-bookmark {
-  background: linear-gradient(to right, #801818, #A32626 45%, #801818 100%);
-  box-shadow:
-    2px 4px 12px rgba(0, 0, 0, 0.55),
-    inset 0 1px 2px rgba(255, 255, 255, 0.3);
-}
-
-/* Antique Marbled Book Endpaper (Inside Cover / Flyleaf) */
-.antique-marbled-endpaper {
-  background-color: #220c05;
-  background-image:
-    radial-gradient(circle at 50% 40%, rgba(212, 163, 37, 0.28) 0%, transparent 65%),
-    radial-gradient(circle at 15% 25%, rgba(181, 48, 0, 0.35) 0%, transparent 50%),
-    radial-gradient(circle at 85% 75%, rgba(140, 78, 40, 0.4) 0%, transparent 55%),
-    repeating-linear-gradient(45deg, rgba(212, 163, 37, 0.04) 0px, rgba(212, 163, 37, 0.04) 2px, transparent 2px, transparent 8px);
-  border: 1px solid rgba(212, 163, 37, 0.4);
-  box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.85);
-}
-
-/* Smooth 3D Book Cover Opening & Closing Keyframes */
-@keyframes bookCoverSwingOpen {
-  0% {
-    transform: rotateY(0deg) translateZ(0px);
-    box-shadow: 0 25px 60px -10px rgba(0, 0, 0, 0.9);
-  }
-  30% {
-    transform: rotateY(-55deg) translateZ(24px);
-    box-shadow: -35px 30px 65px rgba(0, 0, 0, 0.7);
-  }
-  70% {
-    transform: rotateY(-135deg) translateZ(16px);
-    box-shadow: -20px 20px 40px rgba(0, 0, 0, 0.5);
-  }
-  100% {
-    transform: rotateY(-180deg) translateZ(0px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
-  }
-}
-
-@keyframes bookCoverSwingClose {
-  0% {
-    transform: rotateY(-180deg) translateZ(0px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
-  }
-  35% {
-    transform: rotateY(-125deg) translateZ(24px);
-    box-shadow: -25px 25px 50px rgba(0, 0, 0, 0.6);
-  }
-  75% {
-    transform: rotateY(-45deg) translateZ(16px);
-    box-shadow: -35px 30px 65px rgba(0, 0, 0, 0.7);
-  }
-  100% {
-    transform: rotateY(0deg) translateZ(0px);
-    box-shadow: 0 25px 60px -10px rgba(0, 0, 0, 0.9);
-  }
-}
-
-.animate-cover-open {
-  transform-origin: left center;
-  animation: bookCoverSwingOpen 0.85s cubic-bezier(0.25, 1, 0.35, 1) forwards;
-  will-change: transform, box-shadow;
-}
-
-.animate-cover-close {
-  transform-origin: left center;
-  animation: bookCoverSwingClose 0.8s cubic-bezier(0.25, 1, 0.35, 1) forwards;
-  will-change: transform, box-shadow;
-}
-
-/* Realistic, Lightweight & Natural 3D Page Turn Keyframes */
-@keyframes pageTurnForwardRealistic {
-  0% {
-    transform: rotateY(0deg) translateZ(0px) rotateZ(0deg);
-    box-shadow: 0 2px 8px rgba(35, 15, 5, 0.08);
-  }
-  45% {
-    /* Natural delicate paper curl and lift over the spine — airy, not bulging out */
-    transform: rotateY(-85deg) translateZ(8px) rotateZ(-1.5deg);
-    box-shadow: -8px 4px 18px rgba(35, 15, 5, 0.18);
-  }
-  100% {
-    transform: rotateY(-180deg) translateZ(0px) rotateZ(0deg);
-    box-shadow: 0 2px 6px rgba(35, 15, 5, 0.05);
-  }
-}
-
-@keyframes pageTurnBackwardRealistic {
-  0% {
-    transform: rotateY(0deg) translateZ(0px) rotateZ(0deg);
-    box-shadow: 0 2px 8px rgba(35, 15, 5, 0.08);
-  }
-  45% {
-    /* Symmetrical natural lift when turning backward */
-    transform: rotateY(85deg) translateZ(8px) rotateZ(1.5deg);
-    box-shadow: 8px 4px 18px rgba(35, 15, 5, 0.18);
-  }
-  100% {
-    transform: rotateY(180deg) translateZ(0px) rotateZ(0deg);
-    box-shadow: 0 2px 6px rgba(35, 15, 5, 0.05);
-  }
-}
-
-.animate-turn-forward {
-  transform-origin: left center;
-  animation: pageTurnForwardRealistic 0.46s cubic-bezier(0.25, 0.9, 0.35, 1) forwards;
-  will-change: transform;
-}
-
-.animate-turn-backward {
-  transform-origin: right center;
-  animation: pageTurnBackwardRealistic 0.46s cubic-bezier(0.25, 0.9, 0.35, 1) forwards;
-  will-change: transform;
-}
-
-/* Floating Flower Petals (Delicate falling Sakura / Rose petals) */
-@keyframes floatPetal {
-  0% {
-    transform: translate3d(0, -30px, 0) rotate(0deg) scale(0.9);
-    opacity: 0;
-  }
-  15% {
-    opacity: 0.95;
-  }
-  85% {
-    opacity: 0.9;
-  }
-  100% {
-    transform: translate3d(var(--drift-x, 80px), 108vh, 0) rotate(var(--spin-deg, 380deg)) scale(1.05);
-    opacity: 0;
-  }
-}
-
-.animate-petal {
-  animation: floatPetal var(--duration, 8s) cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
-  will-change: transform, opacity;
-}
-
-.burst-petal {
-  position: fixed;
-  top: -30px;
-  pointer-events: none;
-  z-index: 9999;
-  animation: floatPetal var(--duration, 8s) cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
-  will-change: transform, opacity;
-}
-
-/* Festive Confetti Particle Drop */
-@keyframes confettiFall {
-  0% {
-    transform: translate3d(0, -20px, 0) rotateZ(0deg) rotateY(0deg);
-    opacity: 1;
-  }
-  75% {
-    opacity: 0.95;
-  }
-  100% {
-    transform: translate3d(calc((var(--random-x, 0.5) - 0.5) * 200px), 108vh, 0) rotateZ(720deg) rotateY(1080deg);
-    opacity: 0;
-  }
-}
-
-.confetti-piece {
-  position: fixed;
-  top: -15px;
-  width: 9px;
-  height: 14px;
-  border-radius: 2px;
-  z-index: 9999;
-  pointer-events: none;
-  animation: confettiFall 3s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-}
-
-/* Real Polaroid Styling with authentic shadow and paper frame */
-.polaroid-frame {
-  background: #FFFDF8;
-  box-shadow:
-    0 12px 28px -5px rgba(0, 0, 0, 0.55),
-    0 4px 10px -2px rgba(0, 0, 0, 0.4),
-    inset 0 0 2px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
-}
-.polaroid-frame:hover {
-  transform: translateY(-8px) scale(1.04) rotate(0deg) !important;
-  box-shadow:
-    0 22px 38px -6px rgba(0, 0, 0, 0.7),
-    0 8px 18px -3px rgba(0, 0, 0, 0.5);
-  z-index: 50;
-}
-
-/* Vintage Washi Tape Corner */
-.washi-tape {
-  background: rgba(235, 222, 190, 0.7);
-  border-left: 2px dashed rgba(190, 165, 130, 0.5);
-  border-right: 2px dashed rgba(190, 165, 130, 0.5);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(1px);
-}
-
-/* Ink Stamp Reaction Mark */
-@keyframes stampSlam {
-  0% {
-    opacity: 0;
-    transform: scale(2.2) rotate(-15deg);
-  }
-  60% {
-    opacity: 0.95;
-    transform: scale(0.92) rotate(-3deg);
-  }
-  100% {
-    opacity: 0.9;
-    transform: scale(1) rotate(-4deg);
-  }
-}
-
-.animate-stamp {
-  animation: stampSlam 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-}
-
-/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    animation-duration: 0.001ms !important;
+    animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-    transition-duration: 0.001ms !important;
-  }
-}
-
-.admin-grid {
-  grid-template-columns: 1fr;
-}
-
-@media (min-width: 1024px) {
-  .admin-grid {
-    grid-template-columns: 280px 1fr;
   }
 }

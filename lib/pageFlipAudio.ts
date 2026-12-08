@@ -1,7 +1,4 @@
-/**
- * Synthesizes a gentle, organic book page-turning sound effect using the Web Audio API.
- * Requires 0 external audio files, zero network latency, and works offline.
- */
+// Synthesizes paper-turn and cover sounds via Web Audio API without external audio files.
 
 let audioCtx: AudioContext | null = null;
 
@@ -21,10 +18,6 @@ function getAudioContext(): AudioContext | null {
   return audioCtx;
 }
 
-/**
- * Play a soft, realistic paper rustle sound when turning a book page.
- * @param direction 'forward' | 'backward' | 'shuffle'
- */
 export function playPageFlipSound(direction: 'forward' | 'backward' | 'shuffle' = 'forward'): void {
   try {
     const ctx = getAudioContext();
@@ -85,18 +78,14 @@ export function playPageFlipSound(direction: 'forward' | 'backward' | 'shuffle' 
   }
 }
 
-/**
- * Play a rich, satisfying sound when opening the heavy antique book cover.
- */
 export function playBookOpenSound(): void {
   try {
     const ctx = getAudioContext();
     if (!ctx) return;
 
-    // Part 1: Soft paper shuffle
     playPageFlipSound('shuffle');
 
-    // Part 2: Low-frequency gentle leather resonance
+    // Low-frequency cover resonance
     const osc = ctx.createOscillator();
     const gain = ctx.createGain();
     osc.type = 'sine';
@@ -113,9 +102,6 @@ export function playBookOpenSound(): void {
   } catch {}
 }
 
-/**
- * Play a gentle, muted thud when the heavy antique book cover closes.
- */
 export function playBookCloseSound(): void {
   try {
     const ctx = getAudioContext();

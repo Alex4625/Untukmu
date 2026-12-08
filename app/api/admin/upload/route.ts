@@ -16,8 +16,15 @@ export async function POST(request: Request) {
   if (!(file instanceof File)) {
     return NextResponse.json({ error: 'File tidak ditemukan.' }, { status: 400 });
   }
-  if (!file.type.startsWith('image/')) {
-    return NextResponse.json({ error: 'Hanya file gambar yang diizinkan.' }, { status: 400 });
+  const allowedMimeTypes = new Set([
+    'image/jpeg',
+    'image/png',
+    'image/webp',
+    'image/avif',
+    'image/gif'
+  ]);
+  if (!allowedMimeTypes.has(file.type)) {
+    return NextResponse.json({ error: 'Hanya gambar JPG, PNG, WebP, AVIF, atau GIF yang diizinkan.' }, { status: 400 });
   }
   if (file.size > 5 * 1024 * 1024) {
     return NextResponse.json({ error: 'Maksimal foto 5 MB.' }, { status: 400 });

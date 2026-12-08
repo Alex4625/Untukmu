@@ -10,10 +10,18 @@ export type UploadResult = {
   url: string;
 };
 
+const MIME_EXTENSIONS: Record<string, string> = {
+  'image/jpeg': '.jpg',
+  'image/png': '.png',
+  'image/webp': '.webp',
+  'image/avif': '.avif',
+  'image/gif': '.gif'
+};
+
 export async function uploadToStorage(file: File, folder = 'memories'): Promise<UploadResult> {
   const bytes = await file.arrayBuffer();
   const buffer = Buffer.from(bytes);
-  const ext = path.extname(file.name) || '.jpg';
+  const ext = MIME_EXTENSIONS[file.type] || '.jpg';
   const id = crypto.randomUUID();
   const mediaKey = `originals/${folder}/${id}${ext}`;
 

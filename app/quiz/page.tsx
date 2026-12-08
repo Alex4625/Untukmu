@@ -1,13 +1,5 @@
-import LockedNotice from '@/components/LockedNotice';
-import UnifiedBookExperience from '@/components/book/UnifiedBookExperience';
-import { getPublicContent } from '@/lib/publicContent';
-import { isPreviewRequest, type PageSearchParams } from '@/lib/publicPreview';
+import { redirect } from 'next/navigation';
 
-export const dynamic = 'force-dynamic';
-
-export default async function QuizPage({ searchParams }: { searchParams?: PageSearchParams }) {
-  const content = await getPublicContent(await isPreviewRequest(searchParams));
-  if (!content.unlocked) return <LockedNotice title="Chapter ini belum saatnya dibuka" />;
-
-  return <UnifiedBookExperience content={content} targetChapterNumber="05" isInitiallyOpen={true} />;
+export default function QuizRedirectPage() {
+  redirect('/?tab=quiz');
 }

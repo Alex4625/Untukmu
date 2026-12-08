@@ -40,9 +40,10 @@ export async function PUT(request: Request, { params }: { params: Promise<{ reso
         if (typeof body.is_favorite !== 'undefined') updateValues.is_favorite = body.is_favorite ? 1 : 0;
 
         const updated = await db.update(memories).set(updateValues).where(eq(memories.id, id)).returning();
+        if (!updated[0]) return NextResponse.json({ error: 'Data tidak ditemukan.' }, { status: 404 });
         result = {
           ...updated[0],
-          image_url: getMediaUrl(updated[0]?.media_key || null)
+          image_url: getMediaUrl(updated[0].media_key || null)
         };
         break;
       }
@@ -54,6 +55,7 @@ export async function PUT(request: Request, { params }: { params: Promise<{ reso
         if (typeof body.status === 'string') updateValues.status = body.status as 'draft' | 'active' | 'hidden';
 
         const updated = await db.update(letters).set(updateValues).where(eq(letters.id, id)).returning();
+        if (!updated[0]) return NextResponse.json({ error: 'Data tidak ditemukan.' }, { status: 404 });
         result = updated[0];
         break;
       }
@@ -66,6 +68,7 @@ export async function PUT(request: Request, { params }: { params: Promise<{ reso
         if (typeof body.sort_order === 'number') updateValues.sort_order = body.sort_order;
 
         const updated = await db.update(memoryCards).set(updateValues).where(eq(memoryCards.id, id)).returning();
+        if (!updated[0]) return NextResponse.json({ error: 'Data tidak ditemukan.' }, { status: 404 });
         result = updated[0];
         break;
       }
@@ -82,6 +85,7 @@ export async function PUT(request: Request, { params }: { params: Promise<{ reso
         if (typeof body.sort_order === 'number') updateValues.sort_order = body.sort_order;
 
         const updated = await db.update(quizQuestions).set(updateValues).where(eq(quizQuestions.id, id)).returning();
+        if (!updated[0]) return NextResponse.json({ error: 'Data tidak ditemukan.' }, { status: 404 });
         result = updated[0];
         break;
       }
@@ -94,6 +98,7 @@ export async function PUT(request: Request, { params }: { params: Promise<{ reso
         if (typeof body.sort_order === 'number') updateValues.sort_order = body.sort_order;
 
         const updated = await db.update(plans).set(updateValues).where(eq(plans.id, id)).returning();
+        if (!updated[0]) return NextResponse.json({ error: 'Data tidak ditemukan.' }, { status: 404 });
         result = updated[0];
         break;
       }
@@ -122,9 +127,10 @@ export async function PUT(request: Request, { params }: { params: Promise<{ reso
         if (typeof body.status === 'string') updateValues.status = body.status as 'draft' | 'active' | 'hidden';
 
         const updated = await db.update(deskPolaroids).set(updateValues).where(eq(deskPolaroids.id, id)).returning();
+        if (!updated[0]) return NextResponse.json({ error: 'Data tidak ditemukan.' }, { status: 404 });
         result = {
           ...updated[0],
-          image_url: getMediaUrl(updated[0]?.media_key || null)
+          image_url: getMediaUrl(updated[0].media_key || null)
         };
         break;
       }

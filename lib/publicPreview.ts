@@ -3,7 +3,6 @@ export { previewPath } from './publicUrl';
 
 export type PageSearchParams =
   | Promise<Record<string, string | string[] | undefined>>
-  | Record<string, string | string[] | undefined>
   | undefined;
 
 export async function isPreviewRequest(searchParams?: PageSearchParams) {

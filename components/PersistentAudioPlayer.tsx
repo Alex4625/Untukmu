@@ -7,6 +7,8 @@ import { usePathname } from 'next/navigation';
 
 type AudioContextType = {
   isPlaying: boolean;
+  play: () => Promise<void>;
+  pause: () => void;
   togglePlay: () => void;
   musicUrl: string;
   setMusicUrl: (url: string) => void;
@@ -35,25 +37,39 @@ export function AudioProvider({
   const [musicUrl, setMusicUrl] = useState(initialMusicUrl?.trim() || DEFAULT_MUSIC_URL);
   const [error, setError] = useState('');
 
+  async function play() {
+    if (!audioRef.current) return;
+    if (!audioRef.current.paused) {
+      setIsPlaying(true);
+      return;
+    }
+    try {
+      setError('');
+      await audioRef.current.play();
+      setIsPlaying(true);
+    } catch {
+      setIsPlaying(false);
+      setError('Musik belum bisa diputar.');
+    }
+  }
+
+  function pause() {
+    if (!audioRef.current) return;
+    audioRef.current.pause();
+    setIsPlaying(false);
+  }
+
   async function togglePlay() {
     if (!audioRef.current) return;
     if (isPlaying) {
-      audioRef.current.pause();
-      setIsPlaying(false);
+      pause();
     } else {
-      try {
-        setError('');
-        await audioRef.current.play();
-        setIsPlaying(true);
-      } catch {
-        setIsPlaying(false);
-        setError('Musik belum bisa diputar.');
-      }
+      await play();
     }
   }
 
   return (
-    <AudioContext.Provider value={{ isPlaying, togglePlay, musicUrl, setMusicUrl, error }}>
+    <AudioContext.Provider value={{ isPlaying, play, pause, togglePlay, musicUrl, setMusicUrl, error }}>
       {children}
       <audio
         ref={audioRef}

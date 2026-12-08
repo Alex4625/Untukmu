@@ -1,28 +1,36 @@
 import type { Metadata, Viewport } from 'next';
-import { Cormorant_Garamond, DM_Sans } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
+import './reading-room.css';
 import { AudioProvider } from '@/components/PersistentAudioPlayer';
+import PwaRegister from '@/components/pwa/PwaRegister';
 
-const displayFont = Cormorant_Garamond({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600'],
-  style: ['normal', 'italic'],
+const displayFont = localFont({
+  src: [
+    { path: '../public/fonts/cormorant-latin-normal.woff2', weight: '300 700', style: 'normal' },
+    { path: '../public/fonts/cormorant-latin-italic.woff2', weight: '300 700', style: 'italic' }
+  ],
   variable: '--font-display',
   display: 'swap'
 });
 
-const sansFont = DM_Sans({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
+const sansFont = localFont({
+  src: '../public/fonts/dm-sans-latin.woff2',
+  weight: '100 1000',
   variable: '--font-sans',
   display: 'swap'
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://untukmu.pages.dev'),
-  applicationName: 'Untuk Nona',
-  title: 'Untuk Nona - Untuk 10 Desember',
+  applicationName: 'Untuk Sayangku',
+  title: 'Untuk Sayangku - Untuk 10 Desember',
   description: 'Sebuah tempat kecil di internet untuk menyimpan hal-hal indah tentang kamu dan kita.',
+  appleWebApp: {
+    capable: true,
+    title: 'Untuk Sayangku',
+    statusBarStyle: 'black-translucent'
+  },
   alternates: {
     canonical: '/'
   },
@@ -48,15 +56,16 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#120804'
+  themeColor: '#f2ece3'
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className="bg-[#120804]">
-      <body className={`${sansFont.variable} ${displayFont.variable} font-sans bg-[#120804] text-[#FBF5E8] antialiased selection:bg-[#D4A325] selection:text-[#120804]`}>
+    <html lang="id" className="bg-[#f2ece3]">
+      <body className={`${sansFont.variable} ${displayFont.variable} font-sans bg-[#f2ece3] text-[#302725] antialiased selection:bg-[#D4A325] selection:text-[#120804]`}>
         <AudioProvider>
           {children}
+          <PwaRegister />
         </AudioProvider>
       </body>
     </html>

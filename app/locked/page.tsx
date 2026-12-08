@@ -1,5 +1,2 @@
-import LockedNotice from '@/components/LockedNotice';
-
-export default function LockedPage() {
-  return <LockedNotice />;
-}
+import { redirect } from 'next/navigation';
+export default function LockedRedirectPage() { redirect('/'); }

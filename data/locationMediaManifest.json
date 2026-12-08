@@ -1,0 +1,994 @@
+{
+  "01-kos-sanur": [
+    {
+      "num": 9,
+      "code": "#0009",
+      "kind": "photo",
+      "src": "/locations/01-kos-sanur/0009.webp",
+      "thumbSrc": "/locations/01-kos-sanur/thumb-0009.webp",
+      "width": 665,
+      "height": 1440,
+      "dateLabel": "13 Des 2025",
+      "caption": "Video call hangat dari posko menemani malam."
+    },
+    {
+      "num": 53,
+      "code": "#0053",
+      "kind": "photo",
+      "src": "/locations/01-kos-sanur/0053.webp",
+      "thumbSrc": "/locations/01-kos-sanur/thumb-0053.webp",
+      "width": 648,
+      "height": 1440,
+      "dateLabel": "12 Jan 2026",
+      "caption": "Keseharian di Kos Jl. Hang Tuah, Sanur."
+    }
+  ],
+  "02-rumah-tegal-sari": [
+    {
+      "num": 37,
+      "code": "#0037",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0037.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0037.webp",
+      "width": 1085,
+      "height": 1440,
+      "dateLabel": "1 Jan 2026",
+      "caption": "Menyambut Tahun Baru bersama di Rumah Gang Tegal Sari."
+    },
+    {
+      "num": 47,
+      "code": "#0047",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0047.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0047.webp",
+      "width": 720,
+      "height": 540,
+      "dateLabel": "9 Jan 2026",
+      "caption": "Potret masa kecil Nona yang selalu bikin senyum."
+    },
+    {
+      "num": 70,
+      "code": "#0070",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0070.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0070.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "1 Feb 2026",
+      "caption": "Malam santai penuh cerita di Gang Tegal Sari."
+    },
+    {
+      "num": 119,
+      "code": "#0119",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0119.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0119.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "3 Mar 2026",
+      "caption": "Momen manis di rumah setelah menerima hadiah."
+    },
+    {
+      "num": 278,
+      "code": "#0278",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0278.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0278.webp",
+      "width": 1440,
+      "height": 812,
+      "dateLabel": "15 Apr 2026",
+      "caption": "Hari biasa yang terasa spesial di Tegal Sari."
+    },
+    {
+      "num": 367,
+      "code": "#0367",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0367.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0367.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "15 Mei 2026",
+      "caption": "Tawa dan obrolan malam di rumah Nona."
+    },
+    {
+      "num": 482,
+      "code": "#0482",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0482.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0482.webp",
+      "width": 720,
+      "height": 1280,
+      "dateLabel": "22 Jun 2026",
+      "caption": "Bersiap dari Rumah Gang Tegal Sari menuju kampus."
+    },
+    {
+      "num": 588,
+      "code": "#0588",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0588.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0588.webp",
+      "width": 1280,
+      "height": 960,
+      "dateLabel": "25 Jul 2026",
+      "caption": "Sore tenang di rumah sebelum petualangan berikutnya."
+    },
+    {
+      "num": 777,
+      "code": "#0777",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/0777.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-0777.webp",
+      "width": 648,
+      "height": 1440,
+      "dateLabel": "30 Agu 2026",
+      "caption": "Kembali pulang ke suasana hangat Tegal Sari."
+    },
+    {
+      "num": 1023,
+      "code": "#1023",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/1023.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-1023.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "12 Okt 2026",
+      "caption": "Pagi cerah di Rumah Gang Tegal Sari."
+    },
+    {
+      "num": 1156,
+      "code": "#1156",
+      "kind": "video",
+      "src": "/locations/02-rumah-tegal-sari/1156.mp4",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-1156.webp",
+      "width": 360,
+      "height": 640,
+      "dateLabel": "26 Nov 2026",
+      "caption": "Momen ulang tahun Alex 25 November: kejutan hadiah dari Nona di rumah."
+    },
+    {
+      "num": 1157,
+      "code": "#1157",
+      "kind": "photo",
+      "src": "/locations/02-rumah-tegal-sari/1157.webp",
+      "thumbSrc": "/locations/02-rumah-tegal-sari/thumb-1157.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "26 Nov 2026",
+      "caption": "Hadiah ulang tahun Alex 25 November yang penuh kasih dari Nona."
+    }
+  ],
+  "03-katedral-toko-rohani": [
+    {
+      "num": 5,
+      "code": "#0005",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0005.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0005.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "10 Des 2025",
+      "caption": "Surprise ulang tahun Nona di Toko Rohani Katedral."
+    },
+    {
+      "num": 12,
+      "code": "#0012",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0012.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0012.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "14 Des 2025",
+      "caption": "Misa bersama pertama di Katedral Paroki Roh Kudus."
+    },
+    {
+      "num": 31,
+      "code": "#0031",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0031.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0031.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "25 Des 2025",
+      "caption": "Misa Natal bersama di Katedral Denpasar."
+    },
+    {
+      "num": 165,
+      "code": "#0165",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0165.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0165.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "27 Mar 2026",
+      "caption": "Menemani Nona saat bertugas di Toko Rohani Katedral."
+    },
+    {
+      "num": 396,
+      "code": "#0396",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0396.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0396.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "16 Jun 2026",
+      "caption": "Hari-hari hangat di Toko Rohani Katedral."
+    },
+    {
+      "num": 543,
+      "code": "#0543",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0543.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0543.webp",
+      "width": 1440,
+      "height": 1080,
+      "dateLabel": "19 Jul 2026",
+      "caption": "Nona sedang bertugas dengan senyum terbaiknya di Toko Rohani."
+    },
+    {
+      "num": 632,
+      "code": "#0632",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0632.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0632.webp",
+      "width": 1440,
+      "height": 1080,
+      "dateLabel": "2 Agu 2026",
+      "caption": "Misa di Katedral saat Nona menari mengenakan baju adat Manggarai."
+    },
+    {
+      "num": 667,
+      "code": "#0667",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0667.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0667.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "8 Agu 2026",
+      "caption": "Doa dan kebersamaan di halaman Katedral."
+    },
+    {
+      "num": 779,
+      "code": "#0779",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0779.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0779.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "30 Agu 2026",
+      "caption": "Singgah lagi di Toko Rohani Katedral."
+    },
+    {
+      "num": 999,
+      "code": "#0999",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/0999.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-0999.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "5 Okt 2026",
+      "caption": "Cerita kecil di sela kesibukan Toko Rohani."
+    },
+    {
+      "num": 1110,
+      "code": "#1110",
+      "kind": "video",
+      "src": "/locations/03-katedral-toko-rohani/1110.mp4",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-1110.webp",
+      "width": 360,
+      "height": 640,
+      "dateLabel": "13 Nov 2026",
+      "caption": "Momen paling berharga: tukar cincin di Katedral Paroki Roh Kudus."
+    },
+    {
+      "num": 1127,
+      "code": "#1127",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/1127.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-1127.webp",
+      "width": 1280,
+      "height": 720,
+      "dateLabel": "22 Nov 2026",
+      "caption": "Misa dan tugas koor OMK di Katedral."
+    },
+    {
+      "num": 1221,
+      "code": "#1221",
+      "kind": "photo",
+      "src": "/locations/03-katedral-toko-rohani/1221.webp",
+      "thumbSrc": "/locations/03-katedral-toko-rohani/thumb-1221.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "6 Des 2026",
+      "caption": "Kembali bersyukur bersama di Katedral menjelang genap satu tahun."
+    }
+  ],
+  "04-kampus-undiknas": [
+    {
+      "num": 18,
+      "code": "#0018",
+      "kind": "photo",
+      "src": "/locations/04-kampus-undiknas/0018.webp",
+      "thumbSrc": "/locations/04-kampus-undiknas/thumb-0018.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "16 Des 2025",
+      "caption": "Keseharian Nona di Kampus UNDIKNAS Denpasar."
+    },
+    {
+      "num": 76,
+      "code": "#0076",
+      "kind": "photo",
+      "src": "/locations/04-kampus-undiknas/0076.webp",
+      "thumbSrc": "/locations/04-kampus-undiknas/thumb-0076.webp",
+      "width": 1440,
+      "height": 839,
+      "dateLabel": "2 Feb 2026",
+      "caption": "Sore hari di lingkungan Kampus UNDIKNAS."
+    },
+    {
+      "num": 153,
+      "code": "#0153",
+      "kind": "photo",
+      "src": "/locations/04-kampus-undiknas/0153.webp",
+      "thumbSrc": "/locations/04-kampus-undiknas/thumb-0153.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "12 Mar 2026",
+      "caption": "Di ruang kelas Kampus UNDIKNAS Sidakarya."
+    },
+    {
+      "num": 488,
+      "code": "#0488",
+      "kind": "photo",
+      "src": "/locations/04-kampus-undiknas/0488.webp",
+      "thumbSrc": "/locations/04-kampus-undiknas/thumb-0488.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "23 Jun 2026",
+      "caption": "Tiba di Kampus UNDIKNAS dengan penuh semangat."
+    },
+    {
+      "num": 1111,
+      "code": "#1111",
+      "kind": "photo",
+      "src": "/locations/04-kampus-undiknas/1111.webp",
+      "thumbSrc": "/locations/04-kampus-undiknas/thumb-1111.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "15 Nov 2026",
+      "caption": "Aula UNDIKNAS: purna tugas organisasi dan bernyanyi di panggung."
+    },
+    {
+      "num": 1119,
+      "code": "#1119",
+      "kind": "photo",
+      "src": "/locations/04-kampus-undiknas/1119.webp",
+      "thumbSrc": "/locations/04-kampus-undiknas/thumb-1119.webp",
+      "width": 1200,
+      "height": 1280,
+      "dateLabel": "15 Nov 2026",
+      "caption": "Merayakan apresiasi dan hadiah di Aula Kampus UNDIKNAS."
+    }
+  ],
+  "05-renon-kpu": [
+    {
+      "num": 773,
+      "code": "#0773",
+      "kind": "video",
+      "src": "/locations/05-renon-kpu/0773.mp4",
+      "thumbSrc": "/locations/05-renon-kpu/thumb-0773.webp",
+      "width": 360,
+      "height": 640,
+      "dateLabel": "27 Agu 2026",
+      "caption": "Olahraga sore yang seru di Lapangan Renon."
+    },
+    {
+      "num": 787,
+      "code": "#0787",
+      "kind": "photo",
+      "src": "/locations/05-renon-kpu/0787.webp",
+      "thumbSrc": "/locations/05-renon-kpu/thumb-0787.webp",
+      "width": 960,
+      "height": 1440,
+      "dateLabel": "4 Sep 2026",
+      "caption": "Foto seru di Photobooth Plaza Renon."
+    },
+    {
+      "num": 795,
+      "code": "#0795",
+      "kind": "photo",
+      "src": "/locations/05-renon-kpu/0795.webp",
+      "thumbSrc": "/locations/05-renon-kpu/thumb-0795.webp",
+      "width": 1280,
+      "height": 720,
+      "dateLabel": "5 Sep 2026",
+      "caption": "Jalan santai berdua di Plaza Renon."
+    },
+    {
+      "num": 812,
+      "code": "#0812",
+      "kind": "photo",
+      "src": "/locations/05-renon-kpu/0812.webp",
+      "thumbSrc": "/locations/05-renon-kpu/thumb-0812.webp",
+      "width": 1440,
+      "height": 1067,
+      "dateLabel": "9 Sep 2026",
+      "caption": "Menemani aktivitas di KPU Kota Denpasar, Jl. Raya Puputan."
+    },
+    {
+      "num": 1025,
+      "code": "#1025",
+      "kind": "photo",
+      "src": "/locations/05-renon-kpu/1025.webp",
+      "thumbSrc": "/locations/05-renon-kpu/thumb-1025.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "12 Okt 2026",
+      "caption": "Menyusuri Jl. Raya Puputan seusai siaran radio."
+    },
+    {
+      "num": 1028,
+      "code": "#1028",
+      "kind": "photo",
+      "src": "/locations/05-renon-kpu/1028.webp",
+      "thumbSrc": "/locations/05-renon-kpu/thumb-1028.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "12 Okt 2026",
+      "caption": "Nonton bioskop bersama di Plaza Renon."
+    },
+    {
+      "num": 1040,
+      "code": "#1040",
+      "kind": "photo",
+      "src": "/locations/05-renon-kpu/1040.webp",
+      "thumbSrc": "/locations/05-renon-kpu/thumb-1040.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "13 Okt 2026",
+      "caption": "Momen lain di KPU Kota Denpasar."
+    }
+  ],
+  "06-panjer-itekes": [
+    {
+      "num": 1,
+      "code": "#0001",
+      "kind": "photo",
+      "src": "/locations/06-panjer-itekes/0001.webp",
+      "thumbSrc": "/locations/06-panjer-itekes/thumb-0001.webp",
+      "width": 1149,
+      "height": 1440,
+      "dateLabel": "6 Des 2025",
+      "caption": "Awal kisah di Panjer saat Nona memberi hadiah untuk Alex."
+    },
+    {
+      "num": 2,
+      "code": "#0002",
+      "kind": "photo",
+      "src": "/locations/06-panjer-itekes/0002.webp",
+      "thumbSrc": "/locations/06-panjer-itekes/thumb-0002.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "6 Des 2025",
+      "caption": "Senyum hangat di Panjer pada Desember pertama kita."
+    },
+    {
+      "num": 11,
+      "code": "#0011",
+      "kind": "photo",
+      "src": "/locations/06-panjer-itekes/0011.webp",
+      "thumbSrc": "/locations/06-panjer-itekes/thumb-0011.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "13 Des 2025",
+      "caption": "Singgah bersama di Tukad Pakerisan, Panjer."
+    },
+    {
+      "num": 1196,
+      "code": "#1196",
+      "kind": "photo",
+      "src": "/locations/06-panjer-itekes/1196.webp",
+      "thumbSrc": "/locations/06-panjer-itekes/thumb-1196.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "1 Des 2026",
+      "caption": "Merayakan sidang skripsi Kak Nadia di ITEKES Bali Denpasar."
+    },
+    {
+      "num": 1207,
+      "code": "#1207",
+      "kind": "photo",
+      "src": "/locations/06-panjer-itekes/1207.webp",
+      "thumbSrc": "/locations/06-panjer-itekes/thumb-1207.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "1 Des 2026",
+      "caption": "Kebersamaan penuh bangga di kampus ITEKES Bali."
+    },
+    {
+      "num": 1211,
+      "code": "#1211",
+      "kind": "video",
+      "src": "/locations/06-panjer-itekes/1211.mp4",
+      "thumbSrc": "/locations/06-panjer-itekes/thumb-1211.webp",
+      "width": 640,
+      "height": 360,
+      "dateLabel": "1 Des 2026",
+      "caption": "Suasana meriah perayaan sidang skripsi Kak Nadia di ITEKES Bali."
+    }
+  ],
+  "07-pantai-sanur-icon": [
+    {
+      "num": 158,
+      "code": "#0158",
+      "kind": "photo",
+      "src": "/locations/07-pantai-sanur-icon/0158.webp",
+      "thumbSrc": "/locations/07-pantai-sanur-icon/thumb-0158.webp",
+      "width": 1440,
+      "height": 1080,
+      "dateLabel": "20 Mar 2026",
+      "caption": "Menikmati angin laut malam di Pantai Sanur."
+    },
+    {
+      "num": 288,
+      "code": "#0288",
+      "kind": "video",
+      "src": "/locations/07-pantai-sanur-icon/0288.mp4",
+      "thumbSrc": "/locations/07-pantai-sanur-icon/thumb-0288.webp",
+      "width": 360,
+      "height": 640,
+      "dateLabel": "1 Mei 2026",
+      "caption": "Serunya gowes sepeda menyusuri pesisir Pantai Sanur."
+    },
+    {
+      "num": 289,
+      "code": "#0289",
+      "kind": "photo",
+      "src": "/locations/07-pantai-sanur-icon/0289.webp",
+      "thumbSrc": "/locations/07-pantai-sanur-icon/thumb-0289.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "1 Mei 2026",
+      "caption": "Istirahat sejenak di jalur sepeda Pantai Sanur."
+    },
+    {
+      "num": 305,
+      "code": "#0305",
+      "kind": "photo",
+      "src": "/locations/07-pantai-sanur-icon/0305.webp",
+      "thumbSrc": "/locations/07-pantai-sanur-icon/thumb-0305.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "1 Mei 2026",
+      "caption": "Tawa ringan di pinggir pantai Sanur sore itu."
+    },
+    {
+      "num": 321,
+      "code": "#0321",
+      "kind": "photo",
+      "src": "/locations/07-pantai-sanur-icon/0321.webp",
+      "thumbSrc": "/locations/07-pantai-sanur-icon/thumb-0321.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "1 Mei 2026",
+      "caption": "Senja lembut di pesisir timur Sanur."
+    },
+    {
+      "num": 530,
+      "code": "#0530",
+      "kind": "photo",
+      "src": "/locations/07-pantai-sanur-icon/0530.webp",
+      "thumbSrc": "/locations/07-pantai-sanur-icon/thumb-0530.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "14 Jul 2026",
+      "caption": "Hangout seru di Icon Bali Mall, Sanur."
+    },
+    {
+      "num": 536,
+      "code": "#0536",
+      "kind": "photo",
+      "src": "/locations/07-pantai-sanur-icon/0536.webp",
+      "thumbSrc": "/locations/07-pantai-sanur-icon/thumb-0536.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "14 Jul 2026",
+      "caption": "Momen manis di Icon Bali Mall sebelum pulang."
+    }
+  ],
+  "08-kuliner-studio": [
+    {
+      "num": 59,
+      "code": "#0059",
+      "kind": "photo",
+      "src": "/locations/08-kuliner-studio/0059.webp",
+      "thumbSrc": "/locations/08-kuliner-studio/thumb-0059.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "25 Jan 2026",
+      "caption": "Memberikan buket bunga untuk Nona di Toko Bunga Syifa Florist."
+    },
+    {
+      "num": 92,
+      "code": "#0092",
+      "kind": "photo",
+      "src": "/locations/08-kuliner-studio/0092.webp",
+      "thumbSrc": "/locations/08-kuliner-studio/thumb-0092.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "14 Feb 2026",
+      "caption": "Momen Valentine dengan senyum paling manis."
+    },
+    {
+      "num": 372,
+      "code": "#0372",
+      "kind": "photo",
+      "src": "/locations/08-kuliner-studio/0372.webp",
+      "thumbSrc": "/locations/08-kuliner-studio/thumb-0372.webp",
+      "width": 1327,
+      "height": 1440,
+      "dateLabel": "15 Mei 2026",
+      "caption": "Berfoto rapi di Sempat Studio."
+    },
+    {
+      "num": 384,
+      "code": "#0384",
+      "kind": "photo",
+      "src": "/locations/08-kuliner-studio/0384.webp",
+      "thumbSrc": "/locations/08-kuliner-studio/thumb-0384.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "2 Jun 2026",
+      "caption": "Berburu kuliner Babi Guling Pan Ana."
+    },
+    {
+      "num": 505,
+      "code": "#0505",
+      "kind": "photo",
+      "src": "/locations/08-kuliner-studio/0505.webp",
+      "thumbSrc": "/locations/08-kuliner-studio/thumb-0505.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "8 Jul 2026",
+      "caption": "Makan siang hangat di Bakmi Akiu Barito."
+    },
+    {
+      "num": 516,
+      "code": "#0516",
+      "kind": "video",
+      "src": "/locations/08-kuliner-studio/0516.mp4",
+      "thumbSrc": "/locations/08-kuliner-studio/thumb-0516.webp",
+      "width": 640,
+      "height": 360,
+      "dateLabel": "11 Jul 2026",
+      "caption": "Petualangan kuliner babi guling sampai ke Tabanan."
+    },
+    {
+      "num": 521,
+      "code": "#0521",
+      "kind": "photo",
+      "src": "/locations/08-kuliner-studio/0521.webp",
+      "thumbSrc": "/locations/08-kuliner-studio/thumb-0521.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "11 Jul 2026",
+      "caption": "Menikmati sajian khas Tabanan berdua."
+    }
+  ],
+  "09-pantai-bali-selatan": [
+    {
+      "num": 78,
+      "code": "#0078",
+      "kind": "photo",
+      "src": "/locations/09-pantai-bali-selatan/0078.webp",
+      "thumbSrc": "/locations/09-pantai-bali-selatan/thumb-0078.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "4 Feb 2026",
+      "caption": "Panorama luas Samudra Hindia dari Pantai Nyang-Nyang."
+    },
+    {
+      "num": 81,
+      "code": "#0081",
+      "kind": "video",
+      "src": "/locations/09-pantai-bali-selatan/0081.mp4",
+      "thumbSrc": "/locations/09-pantai-bali-selatan/thumb-0081.webp",
+      "width": 640,
+      "height": 360,
+      "dateLabel": "4 Feb 2026",
+      "caption": "Deburan ombak dan angin bebas di Pantai Nyang-Nyang."
+    },
+    {
+      "num": 125,
+      "code": "#0125",
+      "kind": "photo",
+      "src": "/locations/09-pantai-bali-selatan/0125.webp",
+      "thumbSrc": "/locations/09-pantai-bali-selatan/thumb-0125.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "4 Mar 2026",
+      "caption": "Jalan santai menikmati ombak di Pantai Kuta."
+    },
+    {
+      "num": 415,
+      "code": "#0415",
+      "kind": "photo",
+      "src": "/locations/09-pantai-bali-selatan/0415.webp",
+      "thumbSrc": "/locations/09-pantai-bali-selatan/thumb-0415.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "17 Jun 2026",
+      "caption": "Berdiri di antara tebing kapur megah Bali Selatan."
+    },
+    {
+      "num": 465,
+      "code": "#0465",
+      "kind": "photo",
+      "src": "/locations/09-pantai-bali-selatan/0465.webp",
+      "thumbSrc": "/locations/09-pantai-bali-selatan/thumb-0465.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "17 Jun 2026",
+      "caption": "Celah karang dan cahaya sore di pantai selatan."
+    },
+    {
+      "num": 713,
+      "code": "#0713",
+      "kind": "photo",
+      "src": "/locations/09-pantai-bali-selatan/0713.webp",
+      "thumbSrc": "/locations/09-pantai-bali-selatan/thumb-0713.webp",
+      "width": 720,
+      "height": 1280,
+      "dateLabel": "18 Agu 2026",
+      "caption": "Menunggu matahari turun di atas batu karang Bali Selatan."
+    },
+    {
+      "num": 738,
+      "code": "#0738",
+      "kind": "photo",
+      "src": "/locations/09-pantai-bali-selatan/0738.webp",
+      "thumbSrc": "/locations/09-pantai-bali-selatan/thumb-0738.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "18 Agu 2026",
+      "caption": "Siluet hangat di pantai karang senja."
+    }
+  ],
+  "10-bedugul": [
+    {
+      "num": 184,
+      "code": "#0184",
+      "kind": "photo",
+      "src": "/locations/10-bedugul/0184.webp",
+      "thumbSrc": "/locations/10-bedugul/thumb-0184.webp",
+      "width": 720,
+      "height": 1280,
+      "dateLabel": "3 Apr 2026",
+      "caption": "Tiba di udara sejuk pegunungan The Blooms Garden, Bedugul."
+    },
+    {
+      "num": 226,
+      "code": "#0226",
+      "kind": "photo",
+      "src": "/locations/10-bedugul/0226.webp",
+      "thumbSrc": "/locations/10-bedugul/thumb-0226.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "4 Apr 2026",
+      "caption": "Dikelilingi taman bunga warna-warni di Bedugul."
+    },
+    {
+      "num": 264,
+      "code": "#0264",
+      "kind": "photo",
+      "src": "/locations/10-bedugul/0264.webp",
+      "thumbSrc": "/locations/10-bedugul/thumb-0264.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "4 Apr 2026",
+      "caption": "Berfoto di spot ikonik The Blooms Garden."
+    },
+    {
+      "num": 336,
+      "code": "#0336",
+      "kind": "photo",
+      "src": "/locations/10-bedugul/0336.webp",
+      "thumbSrc": "/locations/10-bedugul/thumb-0336.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "14 Mei 2026",
+      "caption": "Suasana damai di Biara Gereja Katolik St. Yoseph Karmel, Bedugul."
+    },
+    {
+      "num": 339,
+      "code": "#0339",
+      "kind": "video",
+      "src": "/locations/10-bedugul/0339.mp4",
+      "thumbSrc": "/locations/10-bedugul/thumb-0339.webp",
+      "width": 360,
+      "height": 640,
+      "dateLabel": "14 Mei 2026",
+      "caption": "Langkah tenang menyusuri halaman Biara Karmel Bedugul."
+    },
+    {
+      "num": 350,
+      "code": "#0350",
+      "kind": "photo",
+      "src": "/locations/10-bedugul/0350.webp",
+      "thumbSrc": "/locations/10-bedugul/thumb-0350.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "14 Mei 2026",
+      "caption": "Hawa dingin dan pepohonan rindang di Biara Karmel."
+    },
+    {
+      "num": 364,
+      "code": "#0364",
+      "kind": "photo",
+      "src": "/locations/10-bedugul/0364.webp",
+      "thumbSrc": "/locations/10-bedugul/thumb-0364.webp",
+      "width": 1440,
+      "height": 810,
+      "dateLabel": "14 Mei 2026",
+      "caption": "Doa hening di dataran tinggi Bedugul sebelum turun ke kota."
+    }
+  ],
+  "11-gunung-batur": [
+    {
+      "num": 845,
+      "code": "#0845",
+      "kind": "video",
+      "src": "/locations/11-gunung-batur/0845.mp4",
+      "thumbSrc": "/locations/11-gunung-batur/thumb-0845.webp",
+      "width": 640,
+      "height": 360,
+      "dateLabel": "13 Sep 2026",
+      "caption": "Langkah pendakian menuju puncak Gunung Batur 1717 mdpl."
+    },
+    {
+      "num": 846,
+      "code": "#0846",
+      "kind": "photo",
+      "src": "/locations/11-gunung-batur/0846.webp",
+      "thumbSrc": "/locations/11-gunung-batur/thumb-0846.webp",
+      "width": 720,
+      "height": 1280,
+      "dateLabel": "13 Sep 2026",
+      "caption": "Menaklukkan jalur berbatu Gunung Batur bersama."
+    },
+    {
+      "num": 862,
+      "code": "#0862",
+      "kind": "photo",
+      "src": "/locations/11-gunung-batur/0862.webp",
+      "thumbSrc": "/locations/11-gunung-batur/thumb-0862.webp",
+      "width": 960,
+      "height": 1280,
+      "dateLabel": "13 Sep 2026",
+      "caption": "Cahaya pagi mulai menyapa kaldera dan Danau Batur."
+    },
+    {
+      "num": 888,
+      "code": "#0888",
+      "kind": "photo",
+      "src": "/locations/11-gunung-batur/0888.webp",
+      "thumbSrc": "/locations/11-gunung-batur/thumb-0888.webp",
+      "width": 1280,
+      "height": 720,
+      "dateLabel": "13 Sep 2026",
+      "caption": "Berdua di atas awan pada ketinggian 1717 mdpl."
+    },
+    {
+      "num": 913,
+      "code": "#0913",
+      "kind": "photo",
+      "src": "/locations/11-gunung-batur/0913.webp",
+      "thumbSrc": "/locations/11-gunung-batur/thumb-0913.webp",
+      "width": 720,
+      "height": 1280,
+      "dateLabel": "13 Sep 2026",
+      "caption": "Senyum lega setelah mencapai puncak tertinggi."
+    },
+    {
+      "num": 928,
+      "code": "#0928",
+      "kind": "photo",
+      "src": "/locations/11-gunung-batur/0928.webp",
+      "thumbSrc": "/locations/11-gunung-batur/thumb-0928.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "13 Sep 2026",
+      "caption": "Kenangan sunrise Kintamani yang tak tergantikan."
+    },
+    {
+      "num": 933,
+      "code": "#0933",
+      "kind": "photo",
+      "src": "/locations/11-gunung-batur/0933.webp",
+      "thumbSrc": "/locations/11-gunung-batur/thumb-0933.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "14 Sep 2026",
+      "caption": "Rasa syukur setelah menyelesaikan pendakian Gunung Batur."
+    }
+  ],
+  "12-dermaga-jogja": [
+    {
+      "num": 606,
+      "code": "#0606",
+      "kind": "photo",
+      "src": "/locations/12-dermaga-jogja/0606.webp",
+      "thumbSrc": "/locations/12-dermaga-jogja/thumb-0606.webp",
+      "width": 960,
+      "height": 1280,
+      "dateLabel": "27 Jul 2026",
+      "caption": "Momen hangat saat tiba di Yogyakarta untuk company visit."
+    },
+    {
+      "num": 616,
+      "code": "#0616",
+      "kind": "photo",
+      "src": "/locations/12-dermaga-jogja/0616.webp",
+      "thumbSrc": "/locations/12-dermaga-jogja/thumb-0616.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "28 Jul 2026",
+      "caption": "Pagi hari penuh cerita di kota Yogyakarta."
+    },
+    {
+      "num": 621,
+      "code": "#0621",
+      "kind": "photo",
+      "src": "/locations/12-dermaga-jogja/0621.webp",
+      "thumbSrc": "/locations/12-dermaga-jogja/thumb-0621.webp",
+      "width": 720,
+      "height": 1280,
+      "dateLabel": "28 Jul 2026",
+      "caption": "Menyusuri sudut-sudut berkesan selama di Jogja."
+    },
+    {
+      "num": 623,
+      "code": "#0623",
+      "kind": "video",
+      "src": "/locations/12-dermaga-jogja/0623.mp4",
+      "thumbSrc": "/locations/12-dermaga-jogja/thumb-0623.webp",
+      "width": 360,
+      "height": 640,
+      "dateLabel": "28 Jul 2026",
+      "caption": "Potongan video perjalanan tak terlupakan di Yogyakarta."
+    },
+    {
+      "num": 624,
+      "code": "#0624",
+      "kind": "photo",
+      "src": "/locations/12-dermaga-jogja/0624.webp",
+      "thumbSrc": "/locations/12-dermaga-jogja/thumb-0624.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "28 Jul 2026",
+      "caption": "Cerita kebersamaan di tengah agenda company visit Jogja."
+    },
+    {
+      "num": 628,
+      "code": "#0628",
+      "kind": "photo",
+      "src": "/locations/12-dermaga-jogja/0628.webp",
+      "thumbSrc": "/locations/12-dermaga-jogja/thumb-0628.webp",
+      "width": 1080,
+      "height": 1440,
+      "dateLabel": "28 Jul 2026",
+      "caption": "Malam syahdu di Yogyakarta sebelum kembali ke Bali."
+    },
+    {
+      "num": 630,
+      "code": "#0630",
+      "kind": "photo",
+      "src": "/locations/12-dermaga-jogja/0630.webp",
+      "thumbSrc": "/locations/12-dermaga-jogja/thumb-0630.webp",
+      "width": 810,
+      "height": 1440,
+      "dateLabel": "29 Jul 2026",
+      "caption": "Penutup manis perjalanan lintas selat Yogyakarta."
+    }
+  ]
+}

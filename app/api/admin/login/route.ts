@@ -15,6 +15,8 @@ type Attempt = {
 const attempts = new Map<string, Attempt>();
 
 function clientKey(request: Request) {
+  const cfIp = request.headers.get('cf-connecting-ip')?.trim();
+  if (cfIp) return cfIp;
   const forwardedFor = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim();
   return forwardedFor || request.headers.get('x-real-ip') || 'unknown';
 }

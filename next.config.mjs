@@ -7,15 +7,16 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       "base-uri 'self'",
-      "connect-src 'self' https://*.workers.dev https://*.pages.dev",
+      "connect-src 'self' https:",
       "font-src 'self' https://fonts.gstatic.com",
       "form-action 'self'",
       "frame-ancestors 'none'",
-      "img-src 'self' data: blob: https://*.workers.dev https://*.pages.dev",
+      "img-src 'self' data: blob: https:",
       "media-src 'self' https: blob: data:",
       "object-src 'none'",
       `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : ''}`,
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+      "worker-src 'self' blob:",
       "upgrade-insecure-requests"
     ].join('; ')
   },
